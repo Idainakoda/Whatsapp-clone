@@ -1,4 +1,4 @@
-💬 WhatsApp Clone
+💬 Talkley:A Multichat web app
 
 A modern real-time messaging web application inspired by WhatsApp, built using React.js and Firebase. This project demonstrates real-time communication, cloud authentication, file storage, responsive UI, and modern frontend architecture.
 
@@ -131,21 +131,6 @@ Deployment
 
 Firebase Hosting
 
-📸 Screenshots
-
-Add screenshots of the following pages for the best GitHub presentation:
-
-Login Page
-
-Home Screen
-
-Chat Window
-
-Profile Page
-
-Dark Mode
-
-Mobile View
 
 🧠 How It Works
 
