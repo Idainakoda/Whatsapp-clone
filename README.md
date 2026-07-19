@@ -7,6 +7,7 @@ A modern real-time messaging web application inspired by WhatsApp, built using R
 
 🚀 Try it here: https://clone-8cb92.web.app
 
+
 📖 Overview
 
 This project recreates the core experience of WhatsApp Web while showcasing modern web development practices.
@@ -28,6 +29,7 @@ Routing
 Responsive UI
 
 Firebase Services
+
 
 ✨ Features
 
@@ -132,6 +134,7 @@ Deployment
 Firebase Hosting
 
 
+
 🧠 How It Works
 
 Authentication
@@ -154,11 +157,13 @@ Presence
 
 Users automatically appear online while logged in, and their last seen timestamp is updated when they leave.
 
+
+
 🚀 Getting Started
 
 Clone the Repository
 
-git clone https://github.com/your-username/whatsapp-clone.git
+git clone https://github.com/your-username/talkley.git
 
 Navigate into the Project
 
@@ -171,6 +176,8 @@ npm install
 Start Development Server
 
 npm run dev
+
+
 
 🔥 Firebase Configuration
 
@@ -193,6 +200,8 @@ VITE_FIREBASE_STORAGE_BUCKET=
 VITE_FIREBASE_MESSAGING_SENDER_ID=
 VITE_FIREBASE_APP_ID=
 
+
+
 📂 Project Structure
 
 src/
@@ -204,6 +213,8 @@ src/
 ├── assets/
 ├── App.jsx
 └── main.jsx
+
+
 
 🎯 Learning Outcomes
 
@@ -229,6 +240,8 @@ State Management
 
 Responsive UI Design
 
+
+
 📈 Future Improvements
 
 Read Receipts
@@ -249,15 +262,20 @@ End-to-End Encryption
 
 Video & Audio Calling
 
+
+
 🤝 Contributing
 
 Contributions, suggestions, and feedback are always welcome.
 
 If you have ideas for improving this project, feel free to fork the repository and submit a pull request.
 
+
+
 📜 License
 
 This project is created for educational and portfolio purposes.
+
 
 ⭐ Support
 
