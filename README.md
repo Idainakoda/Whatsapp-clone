@@ -163,7 +163,7 @@ Users automatically appear online while logged in, and their last seen timestamp
 
 Clone the Repository
 
-git clone https://github.com/your-username/talkley.git
+git clone https://github.com/Idainakoda/talkley.git
 
 Navigate into the Project
 
